@@ -17,7 +17,7 @@ Tenho interesse em Engenharia de Software, desenvolvimento de aplicações e sol
 
 ## Sobre mim
 
-- 🎓 Cursando **Análise e Desenvolvimento de Sistemas (ADS)** na **UniFECAF**, atualmente no 4º semestre.
+- 🎓 Cursando **Análise e Desenvolvimento de Sistemas (ADS)** na **UniFECAF**, atualmente no 5º semestre.
 - 💼 Atuando como **Estagiário de Tecnologia da Informação no Colégio SER**, com suporte técnico, atendimento a usuários e gerenciamento de chamados.
 - 💻 Desenvolvendo projetos com **Python, JavaScript/TypeScript, SQL e tecnologias web**.
 - 🧩 Aprofundando conhecimentos em **APIs, bancos de dados, testes automatizados e boas práticas de Engenharia de Software**.
